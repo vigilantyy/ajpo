@@ -1,0 +1,39 @@
+/* 
+ * style.css - Custom styles for Registration System
+ * Most styling is done via Bootstrap, this is just for extra touches
+ */
+
+/* Body styling - subtle background for better look */
+body {
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Add some spacing to cards */
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Card header rounded corners */
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+/* Make buttons look slightly better */
+.btn {
+    border-radius: 5px;
+}
+
+/* Hover effect on table rows */
+.table-hover tbody tr:hover {
+    background-color: #e8f0fe;
+    cursor: pointer;
+}
+
+/* Responsive font for mobile */
+@media (max-width: 576px) {
+    h3 {
+        font-size: 1.3rem;
+    }
+}
